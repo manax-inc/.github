@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏭 Factory OS Builder
+# 🏭 Manax : Manufacuring AX
 
 **공장을 위한 소프트웨어를 만듭니다**
 
